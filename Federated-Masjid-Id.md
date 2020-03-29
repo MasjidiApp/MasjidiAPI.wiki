@@ -15,7 +15,7 @@ For more information : https://plus.codes
 
 # API Surface
 
-All APIs should at minimum include Plus code in search result. In ideal case, the only externally way to identify a masjid is the Plus Code. Internally different systems may decide to have ids but they the API surface should only expose plus code
+All APIs should at minimum include Plus code in search result. In ideal case, the only external way to identify a masjid is the Plus Code. Internally different systems may decide to have ids but they the API surface should only expose plus code
 
 Example Plus codes:
 

@@ -1,4 +1,4 @@
-Welcome to the MasjidiAPI wiki!
+# Welcome to the MasjidiAPI wiki!
 
 Masjid API project list:
 

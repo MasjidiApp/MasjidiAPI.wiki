@@ -6,6 +6,7 @@ This is an attempt to document all the available open masjid APIs that are being
 This is the api built and supported by Masjidi App team. The app is available both on android and iOS stores. About 900 masjids across the world are supported by this. Majority of these masjids are in North America, some in Asia and South Africa as well. 
 
 API Info : https://github.com/MasjidiApp/MasjidiAPI
+
 API docs: https://api.masjidiapp.com/docs
 Source Data: Through masjidiapp.com (Admin), crowd sourced or predictive Iqamah engine.
 App Link: 

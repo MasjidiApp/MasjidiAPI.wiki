@@ -20,4 +20,5 @@ All APIs should at minimum include Plus code in search result. In ideal case, th
 Example Plus codes:
 
 5G5CV225%2BG
+
 849WG2JR%2BG3

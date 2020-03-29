@@ -12,3 +12,7 @@ Plus codes give addresses to everyone, everywhere, allowing them to receive deli
 A plus code address looks like a regular address, but with a short code where the street name and number would be. These addresses exist for any location, even for places where there are no roads.
 
 For more information : https://plus.codes
+
+# API Surface
+
+All APIs should at minimum include Plus code in search result. In ideal case, the only externally way to identify a masjid is the Plus Code. Internally different systems may decide to have ids but they the API surface should only expose plus code

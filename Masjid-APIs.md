@@ -25,3 +25,9 @@ This API is being primary used in South Africa and have support for about 50 mas
 API Info : https://salaahtimes.co.za
 
 API Docs: http://api.salaahtimes.co.za
+
+# 3. Mawaqit (Europe)
+
+API Info : https://mawaqit.net/en/
+
+API Docs: https://app.swaggerhub.com/apis/ibra/Mawaqit/2.0
